@@ -1,0 +1,200 @@
+{
+  "mode": "full",
+  "seed": 42,
+  "seconds": 1830.2,
+  "peak_memory_mb": 3699,
+  "python": "3.14.8",
+  "platform": "Linux-6.1.155-x86_64-with-glibc2.43",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  },
+  "rows_after_cleaning": 133595,
+  "config": {
+    "SEED": 42,
+    "ROOT": "/home/user/workspace/eas510-project2-netid",
+    "RAW_DIR": "/home/user/workspace/eas510-project2-netid/data/raw",
+    "SAMPLE_PATH": "/home/user/workspace/eas510-project2-netid/data/sample/sample_movies.csv",
+    "RESULTS_DIR": "/home/user/workspace/eas510-project2-netid/results",
+    "GENRES": [
+      "action",
+      "comedy",
+      "drama",
+      "horror",
+      "romance",
+      "sci-fi"
+    ],
+    "GENRE_MAP": {
+      "action": "action",
+      "comedy": "comedy",
+      "drama": "drama",
+      "horror": "horror",
+      "romance": "romance",
+      "sci-fi": "sci-fi",
+      "scifi": "sci-fi",
+      "action & adventure": "action",
+      "science fiction & fantasy": "sci-fi"
+    },
+    "MIN_WORDS": 5,
+    "TEST_FRAC": 0.15,
+    "VAL_FRAC": 0.15,
+    "TFIDF": {
+      "stop_words": "english",
+      "strip_accents": "unicode",
+      "min_df": 2,
+      "max_df": 0.9,
+      "max_features": 50000,
+      "sublinear_tf": true
+    },
+    "NGRAMS": {
+      "uni": [
+        1,
+        1
+      ],
+      "uni+bi": [
+        1,
+        2
+      ]
+    },
+    "BASELINE": [
+      "naive_bayes",
+      "uni",
+      {
+        "alpha": 1.0
+      }
+    ],
+    "GRID": [
+      [
+        "naive_bayes",
+        "uni",
+        {
+          "alpha": 0.05
+        }
+      ],
+      [
+        "naive_bayes",
+        "uni",
+        {
+          "alpha": 0.2
+        }
+      ],
+      [
+        "naive_bayes",
+        "uni",
+        {
+          "alpha": 1.0
+        }
+      ],
+      [
+        "naive_bayes",
+        "uni+bi",
+        {
+          "alpha": 0.05
+        }
+      ],
+      [
+        "naive_bayes",
+        "uni+bi",
+        {
+          "alpha": 0.2
+        }
+      ],
+      [
+        "naive_bayes",
+        "uni+bi",
+        {
+          "alpha": 1.0
+        }
+      ],
+      [
+        "logistic_regression",
+        "uni",
+        {
+          "C": 1.0,
+          "class_weight": null
+        }
+      ],
+      [
+        "logistic_regression",
+        "uni",
+        {
+          "C": 1.0,
+          "class_weight": "balanced"
+        }
+      ],
+      [
+        "logistic_regression",
+        "uni",
+        {
+          "C": 4.0,
+          "class_weight": null
+        }
+      ],
+      [
+        "logistic_regression",
+        "uni",
+        {
+          "C": 4.0,
+          "class_weight": "balanced"
+        }
+      ],
+      [
+        "logistic_regression",
+        "uni+bi",
+        {
+          "C": 1.0,
+          "class_weight": null
+        }
+      ],
+      [
+        "logistic_regression",
+        "uni+bi",
+        {
+          "C": 1.0,
+          "class_weight": "balanced"
+        }
+      ],
+      [
+        "logistic_regression",
+        "uni+bi",
+        {
+          "C": 4.0,
+          "class_weight": null
+        }
+      ],
+      [
+        "logistic_regression",
+        "uni+bi",
+        {
+          "C": 4.0,
+          "class_weight": "balanced"
+        }
+      ],
+      [
+        "random_forest",
+        "uni",
+        {
+          "n_estimators": 200,
+          "class_weight": null
+        }
+      ],
+      [
+        "random_forest",
+        "uni",
+        {
+          "n_estimators": 200,
+          "class_weight": "balanced_subsample"
+        }
+      ]
+    ],
+    "RF_MAX_ROWS": 40000,
+    "N_BOOT": 1000,
+    "SAMPLE_PER_GENRE": {
+      "imdb_hf": 350,
+      "rt": 200
+    },
+    "SAMPLE_EXTRA_ROWS": 150
+  }
+}

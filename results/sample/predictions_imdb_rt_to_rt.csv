@@ -1,0 +1,146 @@
+key,source,title,true,majority,nb baseline,nb tuned,logreg tuned,rf tuned
+odetojoy_2019,rt,Ode to Joy,comedy,horror,romance,romance,romance,romance
+without_na,rt,Without,drama,horror,drama,drama,drama,drama
+lorencass_2006,rt,Loren Cass,drama,horror,comedy,comedy,comedy,comedy
+whispererindarkness_2011,rt,The Whisperer In Darkness,sci-fi,horror,sci-fi,sci-fi,sci-fi,sci-fi
+undertheskin_2014,rt,Under the Skin,sci-fi,horror,sci-fi,sci-fi,sci-fi,sci-fi
+rover_2014,rt,The Rover,sci-fi,horror,sci-fi,sci-fi,sci-fi,sci-fi
+equalizer2_2018,rt,Equalizer 2,action,horror,action,action,action,action
+anynumbercanplay_na,rt,Any Number Can Play,drama,horror,comedy,comedy,drama,drama
+dogdayafternoon_1975,rt,Dog Day Afternoon,drama,horror,comedy,comedy,drama,action
+ipmanthefinalfight_2013,rt,Ip Man: The Final Fight,action,horror,action,action,action,action
+overtheedge_1979,rt,Over the Edge,drama,horror,horror,drama,drama,horror
+bellesmagicalworld_1998,rt,Belle's Magical World,comedy,horror,sci-fi,sci-fi,sci-fi,comedy
+machine_2014,rt,The Machine,sci-fi,horror,sci-fi,sci-fi,sci-fi,romance
+phantasmravager_2016,rt,Phantasm: Ravager,horror,horror,sci-fi,sci-fi,sci-fi,sci-fi
+mickeyblueeyes_1999,rt,Mickey Blue Eyes,comedy,horror,drama,drama,romance,romance
+devilsdoorway_2018,rt,The Devil's Doorway,horror,horror,horror,horror,horror,horror
+barbieinthenutcracker_2001,rt,Barbie in The Nutcracker,sci-fi,horror,sci-fi,sci-fi,horror,horror
+sealteam6theraidonosamabinladen_na,rt,Seal Team 6: The Raid on Osama Bin Laden,action,horror,action,action,action,sci-fi
+dinosaur_2000,rt,Dinosaur,action,horror,sci-fi,sci-fi,sci-fi,sci-fi
+milesahead_2016,rt,Miles Ahead,drama,horror,comedy,comedy,comedy,drama
+penumbra_2012,rt,Penumbra,horror,horror,romance,romance,romance,horror
+imperium_2016,rt,Imperium,drama,horror,action,action,action,action
+mercy_2018,rt,The Mercy,drama,horror,comedy,comedy,comedy,comedy
+insidiouschapter2_2013,rt,Insidious: Chapter 2,horror,horror,horror,horror,horror,sci-fi
+americanheart_1992,rt,American Heart,drama,horror,drama,drama,drama,drama
+drdolittle_1998,rt,Dr. Dolittle,comedy,horror,horror,horror,comedy,comedy
+cookoff_2017,rt,Cook Off!,comedy,horror,romance,romance,romance,romance
+childsplay_1988,rt,Child's Play,horror,horror,horror,horror,horror,horror
+guilty_2000,rt,The Guilty,drama,horror,drama,drama,drama,drama
+maninthegrayflannelsuit_1956,rt,The Man in the Gray Flannel Suit,drama,horror,drama,drama,drama,drama
+talesofthenight_2012,rt,Tales of the Night,sci-fi,horror,sci-fi,sci-fi,romance,horror
+jodorowskysdune_2014,rt,Jodorowsky's Dune,sci-fi,horror,sci-fi,sci-fi,sci-fi,sci-fi
+katandtheband_na,rt,Kat and the Band,comedy,horror,drama,romance,drama,drama
+barbarosa_1982,rt,Barbarosa,action,horror,action,action,action,drama
+goodboy_2003,rt,Good Boy!,comedy,horror,sci-fi,sci-fi,sci-fi,sci-fi
+paingain_2013,rt,Pain & Gain,action,horror,comedy,comedy,drama,drama
+aligindahouse_2004,rt,Ali G Indahouse,comedy,horror,comedy,comedy,comedy,comedy
+spacehunteradventuresintheforbiddenzone_1983,rt,Spacehunter: Adventures in the Forbidden Zone,sci-fi,horror,sci-fi,sci-fi,sci-fi,action
+seespotrun_2001,rt,See Spot Run,comedy,horror,action,action,action,action
+childsplay2_1990,rt,Child's Play 2,horror,horror,horror,horror,horror,horror
+extremelygoofymovie_2000,rt,An Extremely Goofy Movie,comedy,horror,comedy,comedy,comedy,comedy
+nemesis_na,rt,Nemesis,sci-fi,horror,action,action,comedy,comedy
+noonekilledjessica_2011,rt,No One Killed Jessica,drama,horror,comedy,comedy,sci-fi,drama
+ramonaandbeezus_2010,rt,Ramona and Beezus,comedy,horror,comedy,comedy,comedy,comedy
+questforcamelot_1998,rt,Quest For Camelot,sci-fi,horror,action,sci-fi,action,comedy
+ettheextraterrestrial_1982,rt,E.T. The Extra-Terrestrial,sci-fi,horror,sci-fi,sci-fi,sci-fi,sci-fi
+brainstorm_1983,rt,Brainstorm,sci-fi,horror,sci-fi,sci-fi,sci-fi,sci-fi
+getgone_2020,rt,Get Gone,horror,horror,comedy,comedy,comedy,drama
+littlebuddha_1994,rt,Little Buddha,drama,horror,drama,drama,drama,drama
+kingcharlesiiionmasterpiece_2017,rt,King Charles III on Masterpiece,drama,horror,drama,drama,drama,drama
+readyornot_2019,rt,Ready or Not,horror,horror,comedy,comedy,comedy,horror
+dirt_na,rt,The Dirt,drama,horror,action,action,action,action
+picnicathangingrock_1975,rt,Picnic at Hanging Rock,drama,horror,comedy,comedy,comedy,comedy
+batmanvsteenagemutantninjaturtles_na,rt,Batman vs Teenage Mutant Ninja Turtles,action,horror,action,action,action,action
+petesdragon_1977,rt,Pete's Dragon,sci-fi,horror,drama,drama,drama,drama
+americanpie2_2001,rt,American Pie 2,comedy,horror,comedy,comedy,comedy,horror
+birdsofpreyandthefantabulousemancipationofoneharleyquinn_2020,rt,Birds of Prey (And the Fantabulous Emancipation of One Harley Quinn),action,horror,action,action,action,action
+nateandhayes_1983,rt,Nate and Hayes,action,horror,action,action,action,action
+shoesofthefisherman_1968,rt,The Shoes of the Fisherman,drama,horror,drama,drama,action,drama
+iamvengeance_2018,rt,I Am Vengeance,action,horror,action,action,action,action
+lonelyguy_1984,rt,The Lonely Guy,comedy,horror,drama,drama,comedy,comedy
+borrowers_1998,rt,The Borrowers,sci-fi,horror,horror,sci-fi,horror,sci-fi
+lastkingofscotland_2006,rt,The Last King of Scotland,drama,horror,action,action,action,action
+regardinghenry_1991,rt,Regarding Henry,drama,horror,action,action,action,comedy
+texasrangers_2001,rt,Texas Rangers,action,horror,action,action,action,action
+barbershop2backinbusiness_2004,rt,Barbershop 2: Back in Business,comedy,horror,comedy,comedy,comedy,comedy
+matrixrevolutions_2003,rt,The Matrix Revolutions,sci-fi,horror,sci-fi,sci-fi,sci-fi,sci-fi
+jackthegiantkiller_1962,rt,Jack the Giant Killer,sci-fi,horror,sci-fi,sci-fi,sci-fi,sci-fi
+adventuresofichabodandmrtoad_1949,rt,The Adventures of Ichabod and Mr. Toad,sci-fi,horror,sci-fi,sci-fi,romance,romance
+ready_2011,rt,Ready,comedy,horror,comedy,comedy,romance,romance
+derailed_na,rt,Derailed,action,horror,action,action,action,action
+golmaal3_2010,rt,Golmaal 3,comedy,horror,drama,drama,romance,romance
+pokmon4ever_2002,rt,Pokémon 4Ever,sci-fi,horror,sci-fi,sci-fi,sci-fi,sci-fi
+broadwaymelody_1929,rt,The Broadway Melody,romance,horror,comedy,drama,drama,romance
+rogercormansdeathrace2050_na,rt,Roger Corman's Death Race 2050,action,horror,action,action,action,action
+icorpipresentanotraccediviolenzacarnaletorsobodiesbeartracesofcarnalviolence_1973,rt,I corpi presentano tracce di violenza carnale (Torso) (Bodies Bear Traces of Carnal Violence),horror,horror,horror,horror,horror,horror
+dumbo_2019,rt,Dumbo,sci-fi,horror,sci-fi,sci-fi,sci-fi,comedy
+projectalmanac_2015,rt,Project Almanac,sci-fi,horror,comedy,comedy,comedy,horror
+lodgers_2018,rt,The Lodgers,horror,horror,horror,horror,horror,horror
+christmasprincetheroyalwedding_2018,rt,A Christmas Prince: The Royal Wedding,romance,horror,comedy,comedy,comedy,romance
+sisteract_1992,rt,Sister Act,comedy,horror,comedy,comedy,comedy,comedy
+youdontmesswiththezohan_2008,rt,You Don't Mess With the Zohan,comedy,horror,action,action,action,comedy
+khattameetha_2010,rt,Khatta Meetha,romance,horror,drama,drama,drama,comedy
+gooby_2009,rt,Gooby,sci-fi,horror,sci-fi,sci-fi,sci-fi,comedy
+transporter3_2008,rt,Transporter 3,action,horror,action,action,action,action
+tomorrowland_2015,rt,Tomorrowland,sci-fi,horror,sci-fi,sci-fi,sci-fi,sci-fi
+deltaforce2thecolombianconnection_1990,rt,Delta Force 2: The Colombian Connection,action,horror,action,action,action,action
+burkeandhare_2011,rt,Burke and Hare,comedy,horror,action,action,action,action
+anon_2018,rt,Anon,sci-fi,horror,drama,drama,sci-fi,sci-fi
+wishmaster2evilneverdies_1999,rt,Wishmaster 2: Evil Never Dies,horror,horror,horror,horror,horror,sci-fi
+truthordie_2012,rt,Truth or Die,horror,horror,horror,horror,horror,horror
+sleepdealer_2009,rt,Sleep Dealer,sci-fi,horror,sci-fi,sci-fi,sci-fi,sci-fi
+finalterror_1985,rt,Final Terror,horror,horror,comedy,comedy,romance,romance
+privateresort_1985,rt,Private Resort,comedy,horror,horror,comedy,comedy,horror
+vengeancevalley_1951,rt,Vengeance Valley,action,horror,drama,drama,drama,action
+geros_2015,rt,Güeros,comedy,horror,horror,horror,action,comedy
+inthebedroom_2001,rt,In the Bedroom,drama,horror,drama,romance,romance,drama
+showdogs_2018,rt,Show Dogs,comedy,horror,action,action,comedy,action
+badseed_2001,rt,Bad Seed,horror,horror,horror,horror,horror,action
+tomthumb_1958,rt,Tom Thumb,sci-fi,horror,drama,comedy,drama,drama
+loveranch_2010,rt,Love Ranch,drama,horror,drama,drama,romance,romance
+incrediblejourney_1963,rt,The Incredible Journey,action,horror,comedy,comedy,drama,drama
+youmaynotkissthebride_2012,rt,You May Not Kiss the Bride,comedy,horror,drama,comedy,comedy,romance
+cannibalferox_1981,rt,Cannibal Ferox,horror,horror,horror,horror,horror,horror
+brawlincellblock99_2017,rt,Brawl in Cell Block 99,action,horror,drama,drama,drama,drama
+batmanthedarkknightreturnspart1_2012,rt,"Batman: The Dark Knight Returns, Part 1",action,horror,action,action,action,comedy
+stagatha_2019,rt,St. Agatha,horror,horror,horror,horror,horror,horror
+blackcoatsdaughterfebruary_2017,rt,The Blackcoat's Daughter (February),horror,horror,horror,horror,horror,horror
+nightmareonelmstreet3dreamwarriors_1987,rt,A Nightmare on Elm Street 3: Dream Warriors,horror,horror,horror,horror,horror,sci-fi
+hiddenfigures_2017,rt,Hidden Figures,drama,horror,sci-fi,sci-fi,sci-fi,sci-fi
+byebyeman_2017,rt,The Bye Bye Man,horror,horror,horror,horror,horror,horror
+darkhorse_2016,rt,The Dark Horse,drama,horror,comedy,comedy,comedy,action
+carrie_2002,rt,Carrie,horror,horror,horror,horror,horror,horror
+extracurricular_na,rt,Extracurricular,horror,horror,horror,drama,horror,horror
+behindenemylinesiiaxisofevil_2006,rt,Behind Enemy Lines II: Axis of Evil,action,horror,action,action,action,action
+level16_2019,rt,Level 16,sci-fi,horror,horror,horror,action,horror
+lumumba_2001,rt,Lumumba,drama,horror,action,action,drama,drama
+castleintheground_na,rt,Castle in the Ground,drama,horror,horror,drama,horror,sci-fi
+greatestgameeverplayed_2005,rt,The Greatest Game Ever Played,drama,horror,comedy,comedy,drama,drama
+ghostintheshell_1996,rt,Ghost in the Shell,sci-fi,horror,sci-fi,sci-fi,sci-fi,sci-fi
+itlivesagain_na,rt,It Lives Again,horror,horror,horror,horror,horror,action
+hellomaryloupromnightii_1987,rt,Hello Mary Lou: Prom Night II,horror,horror,horror,horror,horror,action
+salvage_2009,rt,Salvage,horror,horror,horror,horror,horror,horror
+wakeinprovidencealmostmarried_2005,rt,A Wake In Providence (Almost Married),comedy,horror,comedy,comedy,drama,drama
+underwater_2020,rt,Underwater,action,horror,sci-fi,sci-fi,sci-fi,action
+ciambra_2018,rt,A Ciambra,drama,horror,comedy,comedy,comedy,comedy
+princeofdarkness_1987,rt,Prince of Darkness,horror,horror,horror,horror,sci-fi,sci-fi
+invadersfrommars_1953,rt,Invaders from Mars,sci-fi,horror,sci-fi,sci-fi,sci-fi,sci-fi
+bookoflife_2014,rt,The Book of Life,romance,horror,comedy,romance,romance,comedy
+badnewsbears_1976,rt,The Bad News Bears,comedy,horror,comedy,comedy,comedy,comedy
+pov_2004,rt,POV,drama,horror,action,action,comedy,comedy
+roommate_2011,rt,The Roommate,horror,horror,comedy,comedy,comedy,comedy
+topaz_1969,rt,Topaz,action,horror,action,action,action,action
+americanoutlaws_2001,rt,American Outlaws,action,horror,drama,drama,drama,drama
+richardiii_1995,rt,Richard III,drama,horror,drama,drama,drama,horror
+37seconds_na,rt,37 Seconds,drama,horror,comedy,comedy,comedy,comedy
+welcometomooseport_2004,rt,Welcome to Mooseport,comedy,horror,comedy,comedy,comedy,comedy
+jfk_1991,rt,JFK,drama,horror,action,action,action,action
+prince_2014,rt,The Prince,drama,horror,action,action,action,action
+ghostlight_2004,rt,Ghostlight,comedy,horror,sci-fi,sci-fi,sci-fi,comedy
+intotheblue_2005,rt,Into the Blue,action,horror,horror,comedy,comedy,horror
+bright_2017,rt,Bright,drama,horror,sci-fi,sci-fi,sci-fi,sci-fi
+believers_1987,rt,The Believers,horror,horror,horror,horror,horror,horror
+dracula_1931,rt,Dracula,horror,horror,horror,horror,horror,horror
+canyoukeepasecret_2019,rt,Can You Keep a Secret?,comedy,horror,horror,drama,horror,horror

@@ -1,0 +1,7 @@
+family,split,action,comedy,drama,horror,romance,sci-fi,total
+imdb,test,57,51,63,45,50,60,326
+imdb,train,240,247,228,254,241,233,1443
+imdb,val,52,52,59,50,58,53,324
+rt,test,24,28,33,28,4,28,145
+rt,train,130,143,137,142,39,150,741
+rt,val,46,29,30,30,7,22,164

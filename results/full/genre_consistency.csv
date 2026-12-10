@@ -1,0 +1,4 @@
+pair,shared_movies,same_genre_set,share_any_genre,both_single_genre,single_genre_agree
+imdb_hf vs imdb_kaggle,6342,0.76,0.9727,4930,0.9777
+imdb_hf vs rt,8050,0.4819,0.9605,2333,0.9126
+imdb_kaggle vs rt,1044,0.7663,0.9722,824,0.9709

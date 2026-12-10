@@ -1,0 +1,8 @@
+step,imdb_hf,imdb_kaggle,rt,total
+raw rows,2250,0,1200,3450
+has a description,2250,0,1200,3450
+one row per movie per source,2249,0,1200,3449
+exactly one target genre,2099,0,1050,3149
+at least 5 words,2093,0,1050,3143
+one row per movie across imdb sources,2093,0,1050,3143
+no repeated text,2093,0,1050,3143
