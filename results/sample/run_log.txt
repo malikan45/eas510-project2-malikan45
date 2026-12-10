@@ -1,0 +1,115 @@
+mode: sample, loaded 3,450 rows
+
+rows after each step:
+                                 step  imdb_hf  imdb_kaggle   rt  total
+                             raw rows     2250            0 1200   3450
+                    has a description     2250            0 1200   3450
+         one row per movie per source     2249            0 1200   3449
+             exactly one target genre     2099            0 1050   3149
+                     at least 5 words     2093            0 1050   3143
+one row per movie across imdb sources     2093            0 1050   3143
+                     no repeated text     2093            0 1050   3143
+
+genre agreement for movies in two sources:
+                  pair  shared_movies  same_genre_set  share_any_genre  both_single_genre  single_genre_agree
+imdb_hf vs imdb_kaggle              0             NaN              NaN                  0                 NaN
+         imdb_hf vs rt             17          0.5294           0.6471                 15                 0.6
+     imdb_kaggle vs rt              0             NaN              NaN                  0                 NaN
+
+== train on imdb: 1,443 train rows, 324 val rows
+    naive_bayes [uni] alpha=0.05                                   val macro-f1 = 0.446
+    naive_bayes [uni] alpha=0.2                                    val macro-f1 = 0.471
+    naive_bayes [uni] alpha=1.0                                    val macro-f1 = 0.508
+    logistic_regression [uni] C=1.0 class_weight=None              val macro-f1 = 0.526
+    logistic_regression [uni] C=1.0 class_weight=balanced          val macro-f1 = 0.522
+    logistic_regression [uni] C=4.0 class_weight=None              val macro-f1 = 0.502
+    logistic_regression [uni] C=4.0 class_weight=balanced          val macro-f1 = 0.495
+    random_forest [uni] n_estimators=200 class_weight=None         val macro-f1 = 0.464
+    random_forest [uni] n_estimators=200 class_weight=balanced_subsample val macro-f1 = 0.471
+    naive_bayes [uni+bi] alpha=0.05                                val macro-f1 = 0.469
+    naive_bayes [uni+bi] alpha=0.2                                 val macro-f1 = 0.491
+    naive_bayes [uni+bi] alpha=1.0                                 val macro-f1 = 0.508
+    logistic_regression [uni+bi] C=1.0 class_weight=None           val macro-f1 = 0.520
+    logistic_regression [uni+bi] C=1.0 class_weight=balanced       val macro-f1 = 0.514
+    logistic_regression [uni+bi] C=4.0 class_weight=None           val macro-f1 = 0.515
+    logistic_regression [uni+bi] C=4.0 class_weight=balanced       val macro-f1 = 0.509
+    best on val: logreg tuned = logistic_regression [uni] C=1.0 class_weight=None
+
+== train on rt: 741 train rows, 164 val rows
+    naive_bayes [uni] alpha=0.05                                   val macro-f1 = 0.424
+    naive_bayes [uni] alpha=0.2                                    val macro-f1 = 0.422
+    naive_bayes [uni] alpha=1.0                                    val macro-f1 = 0.417
+    logistic_regression [uni] C=1.0 class_weight=None              val macro-f1 = 0.414
+    logistic_regression [uni] C=1.0 class_weight=balanced          val macro-f1 = 0.441
+    logistic_regression [uni] C=4.0 class_weight=None              val macro-f1 = 0.409
+    logistic_regression [uni] C=4.0 class_weight=balanced          val macro-f1 = 0.413
+    random_forest [uni] n_estimators=200 class_weight=None         val macro-f1 = 0.387
+    random_forest [uni] n_estimators=200 class_weight=balanced_subsample val macro-f1 = 0.385
+    naive_bayes [uni+bi] alpha=0.05                                val macro-f1 = 0.438
+    naive_bayes [uni+bi] alpha=0.2                                 val macro-f1 = 0.443
+    naive_bayes [uni+bi] alpha=1.0                                 val macro-f1 = 0.412
+    logistic_regression [uni+bi] C=1.0 class_weight=None           val macro-f1 = 0.427
+    logistic_regression [uni+bi] C=1.0 class_weight=balanced       val macro-f1 = 0.455
+    logistic_regression [uni+bi] C=4.0 class_weight=None           val macro-f1 = 0.423
+    logistic_regression [uni+bi] C=4.0 class_weight=balanced       val macro-f1 = 0.420
+    best on val: logreg tuned = logistic_regression [uni+bi] C=1.0 class_weight=balanced
+
+== train on imdb+rt: 2,184 train rows, 488 val rows
+    naive_bayes [uni] alpha=0.05                                   val macro-f1 = 0.465
+    naive_bayes [uni] alpha=0.2                                    val macro-f1 = 0.498
+    naive_bayes [uni] alpha=1.0                                    val macro-f1 = 0.483
+    logistic_regression [uni] C=1.0 class_weight=None              val macro-f1 = 0.506
+    logistic_regression [uni] C=1.0 class_weight=balanced          val macro-f1 = 0.519
+    logistic_regression [uni] C=4.0 class_weight=None              val macro-f1 = 0.497
+    logistic_regression [uni] C=4.0 class_weight=balanced          val macro-f1 = 0.501
+    random_forest [uni] n_estimators=200 class_weight=None         val macro-f1 = 0.495
+    random_forest [uni] n_estimators=200 class_weight=balanced_subsample val macro-f1 = 0.493
+    naive_bayes [uni+bi] alpha=0.05                                val macro-f1 = 0.482
+    naive_bayes [uni+bi] alpha=0.2                                 val macro-f1 = 0.497
+    naive_bayes [uni+bi] alpha=1.0                                 val macro-f1 = 0.492
+    logistic_regression [uni+bi] C=1.0 class_weight=None           val macro-f1 = 0.522
+    logistic_regression [uni+bi] C=1.0 class_weight=balanced       val macro-f1 = 0.526
+    logistic_regression [uni+bi] C=4.0 class_weight=None           val macro-f1 = 0.507
+    logistic_regression [uni+bi] C=4.0 class_weight=balanced       val macro-f1 = 0.522
+    best on val: logreg tuned = logistic_regression [uni+bi] C=1.0 class_weight=balanced
+
+test results (higher is better, ci = bootstrap 95% for macro-f1):
+        setting        model  accuracy  macro_precision  macro_recall  macro_f1  f1_ci_low  f1_ci_high
+   imdb -> imdb     majority     0.138            0.023         0.167     0.040      0.031       0.050
+   imdb -> imdb  nb baseline     0.451            0.449         0.460     0.442      0.389       0.495
+   imdb -> imdb     nb tuned     0.451            0.449         0.460     0.442      0.389       0.495
+   imdb -> imdb logreg tuned     0.460            0.455         0.467     0.456      0.402       0.506
+   imdb -> imdb     rf tuned     0.402            0.393         0.404     0.396      0.347       0.442
+     imdb -> rt     majority     0.193            0.032         0.167     0.054      0.039       0.069
+     imdb -> rt  nb baseline     0.407            0.401         0.392     0.370      0.295       0.440
+     imdb -> rt     nb tuned     0.407            0.401         0.392     0.370      0.295       0.440
+     imdb -> rt logreg tuned     0.434            0.407         0.418     0.396      0.314       0.466
+     imdb -> rt     rf tuned     0.441            0.433         0.457     0.418      0.340       0.489
+     rt -> imdb     majority     0.175            0.029         0.167     0.050      0.040       0.060
+     rt -> imdb  nb baseline     0.374            0.303         0.372     0.330      0.283       0.372
+     rt -> imdb     nb tuned     0.377            0.310         0.373     0.336      0.291       0.377
+     rt -> imdb logreg tuned     0.383            0.388         0.384     0.369      0.313       0.420
+     rt -> imdb     rf tuned     0.362            0.408         0.351     0.335      0.285       0.383
+       rt -> rt     majority     0.166            0.028         0.167     0.047      0.033       0.062
+       rt -> rt  nb baseline     0.552            0.459         0.474     0.465      0.397       0.538
+       rt -> rt     nb tuned     0.545            0.459         0.468     0.461      0.389       0.531
+       rt -> rt logreg tuned     0.497            0.432         0.424     0.428      0.356       0.497
+       rt -> rt     rf tuned     0.421            0.364         0.360     0.358      0.288       0.422
+imdb+rt -> imdb     majority     0.138            0.023         0.167     0.040      0.031       0.050
+imdb+rt -> imdb  nb baseline     0.457            0.453         0.463     0.436      0.383       0.485
+imdb+rt -> imdb     nb tuned     0.451            0.454         0.457     0.445      0.390       0.498
+imdb+rt -> imdb logreg tuned     0.475            0.468         0.481     0.470      0.416       0.518
+imdb+rt -> imdb     rf tuned     0.408            0.418         0.411     0.410      0.357       0.458
+  imdb+rt -> rt     majority     0.193            0.032         0.167     0.054      0.039       0.069
+  imdb+rt -> rt  nb baseline     0.538            0.456         0.471     0.459      0.388       0.529
+  imdb+rt -> rt     nb tuned     0.572            0.528         0.536     0.526      0.439       0.610
+  imdb+rt -> rt logreg tuned     0.559            0.517         0.523     0.509      0.431       0.582
+  imdb+rt -> rt     rf tuned     0.490            0.465         0.496     0.468      0.377       0.554
+
+macro-f1 of the model picked on validation (rows = train, columns = test):
+         imdb    rt
+imdb    0.456 0.396
+rt      0.369 0.428
+imdb+rt 0.470 0.509
+
+done in 18.9s, peak memory None mb, outputs in results/sample/

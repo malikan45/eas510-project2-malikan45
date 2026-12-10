@@ -1,0 +1,8 @@
+step,imdb_hf,imdb_kaggle,rt,total
+raw rows,297821,108414,17712,423947
+has a description,297821,108414,17391,423626
+one row per movie per source,182960,102576,17384,302920
+exactly one target genre,83021,48173,8056,139250
+at least 5 words,82832,48173,8056,139061
+one row per movie across imdb sources,82832,43243,8056,134131
+no repeated text,82482,43058,8055,133595
